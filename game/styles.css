@@ -1,0 +1,38 @@
+/* Rainline GP — page chrome. The game itself is drawn on the canvas;
+   this only centres it on a dark page and keeps the hint line quiet. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #060912;
+  color: #9fb0d8;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+}
+
+#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #0a0e1a;
+  border: 1px solid #1d2a44;
+  border-radius: 8px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+}
+
+#hint {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+}
